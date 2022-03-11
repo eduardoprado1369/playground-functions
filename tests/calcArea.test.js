@@ -1,6 +1,6 @@
 const { calcArea } = require('../src/challenges');
 
-describe('2 - Crie uma função que calcule área do triângulo', () => {
+describe('2 - Crie uma função que calcule área do triângulo.', () => {
   it('Retorne o valor 250 quando a funcão calcArea é chamada com o parâmetro base com o valor 10 e o parâmetro height com o valor 50', () => {
     expect(calcArea(10, 50)).toBe(250);
   });
