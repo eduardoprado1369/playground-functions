@@ -154,8 +154,18 @@ console.log(splitSentence('Go Trybe'))
   }
 
   // Desafio 10
-  function techList() {
-    // seu código aqui
+  function techList(tecnologias, name) {
+   let tecnologiasOrdenadas = tecnologias.sort()
+   let tecnologiasDesejadas = []
+   if (tecnologias.length < 1) {
+     return 'Vazio!'
+   } else {
+   for (let index = 0; index <= tecnologias.length - 1; index +=1){
+     tecnologiasDesejadas.push({
+       tech: tecnologiasOrdenadas[index],
+       name: name,
+     }) }
+   } return tecnologiasDesejadas
   }
 
   module.exports = {
