@@ -75,47 +75,43 @@ console.log(splitSentence('Go Trybe'))
     
     } return numeroDeVezes
     } 
-  //   let maiorNumero = 0;
-  //   for (let index = 0; index <= array.length - 1; index += 1) {
-  //   if (array[index] > maiorNumero) {
-  //     maiorNumero = array[index]
-  //   } else {
-  //     maiorNumero = 0;
-  //   }
-  //   }
-  //   let numeroDeVezes = 0;
-  //   for (let index2 = 0; index2 <= array.length - 1; index2 += 1) {
-  //   if (array[index2] == maiorNumero) {
-  //     numeroDeVezes += 1
-  //   return numeroDeVezes }
-  // }
-
-// let maiorNumero = Math.max(...array)
-// let numeroDeVezes = 0;
-// for (let index = 0; index <= index.length; index += 1) {
-// if (array[index] === maiorNumero) {
-// numeroDeVezes += 1
-// return numeroDeVezes
-// } 
-// }
-// }
-// console.log(highestCount([0, 0, 0]))
+    // referências: https://www.youtube.com/watch?v=IY7TRbXLU6c&ab_channel=AllThingsJavaScript%2CLLC 
+    // https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/Math/max
   // Desafio 7
-  function catAndMouse() {
-    // seu código aqui
+  function catAndMouse(mouse, cat1, cat2) {
+  if  ((Math.abs(cat1 - mouse) < Math.abs (cat2 - mouse))) {
+    return "cat1"
+  } else if (Math.abs(cat2 - mouse) < Math.abs(cat1 - mouse)) {
+    return "cat2"
+  } else {
+    return "os gatos trombam e o rato foge"
   }
+  }
+  //Referências: https://stackoverflow.com/questions/4652104/convert-a-negative-number-to-a-positive-one-in-javascript
+  // https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/abs
 
   // Desafio 8
-  function fizzBuzz() {
-    // seu código aqui
+  function fizzBuzz(arr) {
+  let novoArr = []
+  for (let index = 0; index <= arr.length - 1; index += 1) {
+  if (arr[index] % 3 === 0 && arr[index] % 5 !== 0) {
+    novoArr.push("fizz")
+  } else if (arr[index] % 5 === 0 && arr[index] % 3 !== 0) {
+    novoArr.push("buzz")
+  } else if (arr[index] % 3 === 0 && arr[index] % 5 === 0) {
+    novoArr.push("fizzBuzz")
+  } else {
+    novoArr.push("bug!")
+  } 
+  } return novoArr
   }
 
   // Desafio 9
   function encode() {
-    // seu código aqui
+  
   }
   function decode() {
-    // seu código aqui
+  
   }
 
   // Desafio 10
