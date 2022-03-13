@@ -57,15 +57,49 @@ console.log(splitSentence('Go Trybe'))
   }
 
   // Desafio 5
-  function footballPoints() {
-    // seu código aqui
+  function footballPoints(wins, ties) {
+  let pontos = wins * 3 + ties
+  return pontos
   }
+
 
   // Desafio 6
-  function highestCount() {
-    // seu código aqui
-  }
+  function highestCount(array) {
+    let maiorNumero = Math.max(...array)
+    console.log(maiorNumero)
+    let numeroDeVezes = 0; 
+    for (let index = 0; index <= array.length - 1; index += 1 ) {
+    if (array[index] === maiorNumero) {
+    numeroDeVezes += 1
+    }
+    
+    } return numeroDeVezes
+    } 
+  //   let maiorNumero = 0;
+  //   for (let index = 0; index <= array.length - 1; index += 1) {
+  //   if (array[index] > maiorNumero) {
+  //     maiorNumero = array[index]
+  //   } else {
+  //     maiorNumero = 0;
+  //   }
+  //   }
+  //   let numeroDeVezes = 0;
+  //   for (let index2 = 0; index2 <= array.length - 1; index2 += 1) {
+  //   if (array[index2] == maiorNumero) {
+  //     numeroDeVezes += 1
+  //   return numeroDeVezes }
+  // }
 
+// let maiorNumero = Math.max(...array)
+// let numeroDeVezes = 0;
+// for (let index = 0; index <= index.length; index += 1) {
+// if (array[index] === maiorNumero) {
+// numeroDeVezes += 1
+// return numeroDeVezes
+// } 
+// }
+// }
+// console.log(highestCount([0, 0, 0]))
   // Desafio 7
   function catAndMouse() {
     // seu código aqui
