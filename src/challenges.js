@@ -107,10 +107,49 @@ console.log(splitSentence('Go Trybe'))
   }
 
   // Desafio 9
-  function encode() {
-  
+  // a -> 1
+  // e -> 2
+  // i -> 3
+  // o -> 4
+  // u -> 5
+
+  function encode(string) {
+  let novaString = '';
+  for (let index = 0; index <= string.length - 1; index += 1) {
+  if (string[index] != 'a' && string[index] != 'e' && string[index] != 'i' && string[index] != 'o' && string[index] != 'u') {
+    novaString += string[index]
+  } else if
+  (string[index] == "a") {
+   novaString += "1"
+  } else if (string[index] == "e") {
+    novaString += "2"
+  } else if (string[index] == "i") {
+    novaString += "3"
+  } else if (string[index] == "o") {
+    novaString += "4"
+  } else if (string[index] == "u") {
+    novaString += "5"
+  } 
+  } return novaString
   }
-  function decode() {
+  function decode(string) {
+    let novaString = '';
+    for (let index = 0; index <= string.length - 1; index += 1) {
+    if (string[index] != '1' && string[index] != '2' && string[index] != '3' && string[index] != '4' && string[index] != '5') {
+      novaString += string[index]
+    } else if
+    (string[index] == "1") {
+     novaString += "a"
+    } else if (string[index] == "2") {
+      novaString += "e"
+    } else if (string[index] == "3") {
+      novaString += "i"
+    } else if (string[index] == "4") {
+      novaString += "o"
+    } else if (string[index] == "5") {
+      novaString += "u"
+    } 
+    } return novaString
   
   }
 
