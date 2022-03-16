@@ -66,13 +66,11 @@ console.log(splitSentence('Go Trybe'))
   // Desafio 6
   function highestCount(array) {
     let maiorNumero = Math.max(...array)
-    console.log(maiorNumero)
     let numeroDeVezes = 0; 
     for (let index = 0; index <= array.length - 1; index += 1 ) {
     if (array[index] === maiorNumero) {
     numeroDeVezes += 1
     }
-    
     } return numeroDeVezes
     } 
     // referências: https://www.youtube.com/watch?v=IY7TRbXLU6c&ab_channel=AllThingsJavaScript%2CLLC 
